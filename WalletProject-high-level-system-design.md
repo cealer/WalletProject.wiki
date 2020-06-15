@@ -1,25 +1,20 @@
 ### Content index
-* [Definitions and Acronyms](https://github.com/cealer/WalletProject/wiki/WalletProject-high-level-system-design/#definitions-and-acronyms)
 * [Change Log](https://github.com/cealer/WalletProject/wiki/WalletProject-high-level-system-design/change-log)
 * [Abstract](https://github.com/cealer/WalletProject/wiki/WalletProject-high-level-system-design/#abstract)
    * [Goal/Objectives](https://github.com/cealer/WalletProject/wiki/WalletProject-high-level-system-design/#goalobjectives)
 * [StakeHolders](https://github.com/cealer/WalletProject/wiki/WalletProject-high-level-system-design/#stakeholders)
 * [Assumptions](https://github.com/cealer/WalletProject/wiki/WalletProject-high-level-system-design/#Assumptions)
 * [Supported use-cases](https://github.com/cealer/WalletProject/wiki/WalletProject-high-level-system-design/#supported-use-cases)
-* Out of Scope
-* Proposal
-* Architecture
-* Phase 1: description
-* Phase 2: nex steps
-* Architecture Diagram description
-* Architecture Diagram
-* External components
-* Owned components
-* End-to-End flow:Sequence Diagram
-* Data Structures
-
-### Definitions and Acronyms
-
+* [Out of Scope](https://github.com/cealer/WalletProject/wiki/WalletProject-high-level-system-design#out-of-scope)
+* [Proposal](https://github.com/cealer/WalletProject/wiki/WalletProject-high-level-system-design#proposal)
+* [Architecture](https://github.com/cealer/WalletProject/wiki/WalletProject-high-level-system-design#architecture)
+  * [Phase 1: description](https://github.com/cealer/WalletProject/wiki/WalletProject-high-level-system-design#phase-1-description-covered-in-this-document)
+  * [Phase 2: next steps](https://github.com/cealer/WalletProject/wiki/WalletProject-high-level-system-design#phase-2next-steps)
+  * [Architecture Diagram description](https://github.com/cealer/WalletProject/wiki/WalletProject-high-level-system-design#architecture-diagram-description)
+  * [State Diagram](https://github.com/cealer/WalletProject/wiki/WalletProject-high-level-system-design#state-diagram)
+  * [Sequence Diagram](https://github.com/cealer/WalletProject/wiki/WalletProject-high-level-system-design#sequence-diagram)
+  * [Domain Model Diagram](https://github.com/cealer/WalletProject/wiki/WalletProject-high-level-system-design#domain-model-diagram)
+  * [Case-Use Payment Diagram](https://github.com/cealer/WalletProject/wiki/WalletProject-high-level-system-design#case-use-payment-diagram)
 ### Change log
 This section will be written after the first review.
 
@@ -64,7 +59,7 @@ The proposed system will use a clean architecture. The architecture will be deve
 ### Architecture diagrams
 In the following diagram find the components of the system. Note the following: The project will be divided into 2 phases. Due to development limitations, previously obtained feedback might be applied as possible. This document's emphasis relies on Phase 1 of the system and will have the following architecture and implementation of the most important component.
 
-Diagrams
+### Diagrams
   ### Archicture Diagram
 ![Clean architecture](https://res.cloudinary.com/practicaldev/image/fetch/s--T7GIdw6s--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://miro.medium.com/max/1488/1%2AD1EvAeK74Gry46JMZM4oOQ.png)
   ### State Diagram
